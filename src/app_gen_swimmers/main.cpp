@@ -23,6 +23,7 @@
 
 #include <iostream>
 #include "MBUtils.h"
+#include "OpenURL.h"
 #include "SwimFldGenerator.h"
 #include "GenSwimmers_Info.h"
 
@@ -55,6 +56,8 @@ int main(int argc, char *argv[])
       handled = generator.setBufferDist(argi.substr(6));
     else if(strBegins(argi, "--buf="))
       handled = generator.setBufferDist(argi.substr(6));
+    else if((argi=="-w") || (argi == "--web") || (argi=="-web"))
+      openURLX("https://oceanai.mit.edu/ivpman/apps/gen_swimmers");
     else if(argi == "--mit") {
       string poly = "60,10:-30.36,-32.84:-4.66,-87.05:85.70,-44.22";
       handled = generator.addPolygon(poly);
