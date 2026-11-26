@@ -2,7 +2,7 @@
 /*    NAME: Michael Benjamin                                     */
 /*    ORGN: Dept of Mechanical Eng / CSAIL, MIT Cambridge MA     */
 /*    FILE: main.cpp                                             */
-/*    DATE: May 1st, 2005                                        */
+/*    DATE: Apr 27th, 2023                                       */
 /*                                                               */
 /* This file is part of MOOS-IvP                                 */
 /*                                                               */
@@ -24,6 +24,7 @@
 #include <iostream>
 #include "SWIM_GUI.h"
 #include "MBUtils.h"
+#include "OpenURL.h"
 #include "SwimView_Info.h"
 
 using namespace std;
@@ -61,6 +62,8 @@ int main(int argc, char *argv[])
     }
     else if(strEnds(argi, ".txt"))
       handled = gui->m_swim_viewer->readSwimFile(argi);      
+    else if((argi=="-w") || (argi == "--web") || (argi=="-web"))
+      openURLX("https://oceanai.mit.edu/ivpman/apps/swimview");
     else if(strEnds(argi, ".tif"))
       tif_file = argi;
     else 
