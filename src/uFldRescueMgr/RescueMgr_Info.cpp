@@ -48,7 +48,7 @@ void showSynopsis()
   blk("  declaration of a winning team.                                 ");
   blk("  The rescue manager is available to participants when running   ");
   blk("  test simulations, but will be run on a shoreside computer by   ");
-  blk("  a competition manager during an competition, simulated or      ");
+  blk("  a competition manager during a competition, simulated or       ");
   blk("  in-water.                                                      ");
 }
 
